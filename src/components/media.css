@@ -1,0 +1,22 @@
+@media only screen and (min-width:360px) and (max-width:640px)
+ {
+   
+    .second
+{
+    display: inline;
+    
+    margin:0px 0px;
+}
+.div
+{
+  display: flex;
+  p 
+  {
+    margin:5px 1px;
+    font-size:10px;
+
+  }
+}
+
+
+}
